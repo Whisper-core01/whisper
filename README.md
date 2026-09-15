@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Historical repository — superseded by [IAA](https://github.com/whisper-core01/IAA).**
+> WHISPER is preserved as the public origin of the research. Active architecture
+> work now continues in IAA under explicit contracts and evidence gates.
+> This repository is not a validated secure communication protocol, and the
+> historical claims below are not current IAA claims.
+
+---
+
 # WHISPER — Formal Presentation Document | p.1
 ## W H I S P E R
 ### Sovereign, Encrypted Communication System
