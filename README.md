@@ -1,9 +1,10 @@
-> [!IMPORTANT]
-> **Historical repository — superseded by [IAA](https://github.com/whisper-core01/IAA).**
-> WHISPER is preserved as the public origin of the research. Active architecture
-> work now continues in IAA under explicit contracts and evidence gates.
-> This repository is not a validated secure communication protocol, and the
-> historical claims below are not current IAA claims.
+> [!CAUTION]
+> **DEPRECATED AND NO LONGER MAINTAINED.**
+> WHISPER is preserved only as the historical origin of the research.
+> Active development continues in [IAA](https://github.com/whisper-core01/IAA)
+> under explicit contracts and evidence gates. No fixes, updates, or support are
+> planned for this repository. WHISPER is not a validated secure communication
+> protocol, and the historical claims below are not current IAA claims.
 
 ---
 
